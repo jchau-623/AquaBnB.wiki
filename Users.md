@@ -32,6 +32,7 @@
 | :---------- | :-------: | -----------: |
 | id          |  integer  | PK, Not null |
 | spotId      |  integer|    FK ref spotsId, Not null |
+| url         | varchar  | Not null|
 
 ## Spots
 | Column | Data Type |  Constraints |
