@@ -7,8 +7,9 @@ MVP:
 - Login/Signup
     - Users can create account
     - Users can login
+    - Demo Login
 - Landing Page
-    - Dive in button redirects to all spots
+    - Clicking a city sends you to that city where you can review it
     - Log In button
         - Redirects to login page
     - Sign Up button
@@ -18,3 +19,7 @@ MVP:
         - Password
         - Button
 -Spot Page
+     - Name, heading, picture, description, and then reviews
+     - Create and edit spot modals
+     - Can only edit your own reviews
+- Home page has all spots excluding your own
