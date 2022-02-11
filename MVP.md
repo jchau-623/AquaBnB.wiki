@@ -20,6 +20,6 @@ MVP:
         - Button
 -Spot Page
      - Name, heading, picture, description, and then reviews
-     - Create and edit spot modals
-     - Can only edit your own reviews
+     - Create and edit spot modals (all CRUD features)
+     - Can only edit your own reviews (all CRUD features)
 - Home page has all spots excluding your own
