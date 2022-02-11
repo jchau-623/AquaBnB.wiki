@@ -1,6 +1,6 @@
-Audience: People looking for vegetarian food in their area
+Audience: People looking for underwater travel
 
-Purpose: Provide clean UI to allow users to find something suitable to their taste efficiently and then leave a review
+Purpose: Let people visit lost and now found underwater cities
 
 MVP:
 
