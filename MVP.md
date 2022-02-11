@@ -1,6 +1,7 @@
 Audience: People looking for underwater travel
 
 Purpose: Let people visit lost and now found underwater cities
+## Only users that are logged in can create spots and reviews
 
 MVP:
 
